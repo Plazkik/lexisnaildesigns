@@ -1,0 +1,22 @@
+LEXI'S NAIL DESIGNS — BOOKING REQUEST FORM
+
+The booking form is a request form, not an automatic confirmed booking.
+Customers choose a preferred date/time, enter contact details and submit.
+Lexi contacts them by text to confirm. Nothing is automatically blocked in a calendar.
+
+NETLIFY SETUP:
+1. Deploy this entire folder to the existing Netlify site (the folder containing index.html, images/, and thank-you.html).
+2. In the Netlify site dashboard, open Forms and select Enable form detection if it is not already enabled.
+3. Redeploy after enabling form detection.
+4. After deployment, open Forms > Active forms and confirm "appointment-request" appears.
+5. Open Forms > Submission notifications > Add notification > Email notification.
+6. Enter Lexi's Gmail address as the recipient. If Netlify asks for confirmation, Lexi must open that email and confirm.
+7. Submit a test request from the public website and check that the notification arrives.
+
+The notification includes name, phone, email, service, requested date/time and design details. The customer's email field is used as Reply-To, so Lexi can reply to the customer by email if needed. For texting, use the phone number in the notification.
+
+NOTE:
+- This version does not check live availability or prevent two customers from requesting the same time.
+- The date/time are preferred choices only; Lexi confirms manually by text.
+- Do not tell customers their appointment is confirmed until Lexi texts them.
+- The form is processed by Netlify Forms; check the current Forms usage/plan limits in the Netlify dashboard.

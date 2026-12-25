@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lexi's Nail Designs — custom nail sets and press-on nails in Oromocto, New Brunswick.">
+<title>Lexi's Nail Designs | Good nails. Great mood.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f3ee;--paper:#fffdf9;--ink:#40312f;--muted:#897875;--rose:#b77f8e;--rose-dark:#75404a;--line:#e7d8d1;--blush:#ead8d2;--gold:#b69a7d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.topline{height:5px;background:var(--rose-dark)}
+header{min-height:90px;padding:10px 7vw;display:flex;align-items:center;justify-content:space-between;background:rgba(248,243,238,.97);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;gap:20px}
+.brand-wrap{display:flex;align-items:center;gap:13px}.brand-logo{width:68px;height:68px;object-fit:cover;border-radius:50%;clip-path:circle(49%);border:1px solid #dfc8bb}.brand{font-family:"Playfair Display",serif;font-size:22px;letter-spacing:.02em}.brand small{display:block;font:9px "DM Sans",sans-serif;letter-spacing:.23em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+nav{display:flex;gap:26px;align-items:center;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#66585a}nav a:hover{color:var(--rose-dark)}.navbook,.button{background:var(--rose-dark);color:white;padding:14px 22px;border-radius:2px;display:inline-block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--rose-dark);transition:.2s}.navbook:hover,.button:hover{background:#59313a;color:#fff;transform:translateY(-1px)}
+.hero{display:grid;grid-template-columns:.9fr 1.1fr;min-height:510px;padding:48px 7vw 54px;gap:5vw;align-items:center;background:var(--paper)}.eyebrow{font-size:9px;letter-spacing:.23em;text-transform:uppercase;color:var(--rose-dark)}h1,h2,h3{font-family:"Playfair Display",serif;font-weight:400}h1{font-size:clamp(48px,6vw,82px);line-height:1.04;margin:22px 0;color:#9d7180}h1 span{display:block;color:#493b3e}.hero p{max-width:390px;line-height:1.8;font-size:13px;color:var(--muted);margin:0 0 27px}.hero-note{font-size:10px;color:var(--muted);margin-top:18px}.hero-photo{height:430px;overflow:hidden;background:var(--blush)}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.section{padding:78px 7vw}.section-head{margin-bottom:30px}.section h2{font-size:42px;margin:10px 0 8px}.sub{font-size:12px;color:var(--muted);line-height:1.7}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{background:var(--paper);padding:10px 10px 17px}.tile img{width:100%;height:330px;object-fit:cover;display:block}.tile h3{font-size:21px;margin:14px 5px 4px}.tile p{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 5px}
+.story{background:var(--rose-dark);color:#fff8f3;text-align:center;padding:58px 7vw}.story h2{font-size:38px;margin:12px 0}.story p{max-width:600px;margin:0 auto;font-size:12px;line-height:1.8;color:#f0dfe1}
+.services{background:var(--paper)}.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.price-card{border:1px solid var(--line);padding:25px 27px;background:#fffdfa}.price-card h3{font-size:25px;margin:0 0 17px;padding-bottom:12px;border-bottom:1px solid var(--line)}.price-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dotted #d9cbc5;font-size:12px}.price-row:last-child{border:0}.price-row span:last-child{font-weight:600;color:var(--rose-dark);white-space:nowrap}.price-note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:22px}
+.pressons{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;background:#f0e5e1}.pressons img{width:100%;height:390px;object-fit:cover}.pressons h2{font-size:42px}.pressons p{font-size:13px;line-height:1.9;color:#75686a;max-width:440px}
+.booking{text-align:center;background:var(--paper)}.booking p{max-width:520px;margin:0 auto 24px}.booking-instruction{max-width:620px;margin:0 auto 28px!important;padding:16px 22px;border:1px solid var(--line);background:#fffdfa;color:var(--muted);font-size:12px;line-height:1.8}.booking-instruction strong{display:block;margin-bottom:4px;color:var(--rose-dark);font-family:"Playfair Display",serif;font-size:17px;font-weight:400}.contact{background:#ead8d7;text-align:center;padding:55px 7vw}.contact h2{font-size:34px;margin:10px 0}.contact p{font-size:12px;color:#6d5d60;line-height:1.9}.social{display:inline-block;margin-top:12px;border-bottom:1px solid var(--rose-dark);padding-bottom:4px;color:var(--rose-dark);font-size:12px}
+footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:.08em}.mobile-cta{display:none}
+@media(max-width:760px){header{min-height:76px;padding:9px 5vw;align-items:center}.brand-logo{width:53px;height:53px}.brand{font-size:17px}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:8px;max-width:58%}nav .navbook{padding:9px 10px}.hero{grid-template-columns:1fr;padding:38px 6vw;gap:25px}.hero-photo{height:330px;grid-row:1}.hero-copy{grid-row:2}h1{font-size:57px}.section{padding:58px 6vw}.section h2,.pressons h2{font-size:34px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.tile{padding:7px}.tile img{height:245px}.tile h3{font-size:17px}.price-grid{grid-template-columns:1fr;gap:14px}.pressons{grid-template-columns:1fr;padding:55px 6vw;gap:25px}.pressons img{height:300px}.story h2{font-size:31px}.booking{padding:60px 6vw}footer{flex-direction:column;text-align:center}.mobile-cta{display:block;position:fixed;bottom:12px;left:5%;width:90%;text-align:center;z-index:8;box-shadow:0 5px 25px #4a303455}body{padding-bottom:65px}}
+
+.booking-form{max-width:760px;margin:32px auto 0;text-align:left;background:#fffdfa;border:1px solid var(--line);padding:28px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.booking-form label{display:flex;flex-direction:column;gap:8px;font-size:11px;letter-spacing:.06em;color:#66585a}
+.booking-form input,.booking-form select,.booking-form textarea{width:100%;border:1px solid var(--line);background:#fffdf9;padding:13px 12px;color:var(--ink);font:13px "DM Sans",sans-serif;border-radius:0;min-height:44px}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{outline:2px solid var(--rose);outline-offset:1px}
+.booking-form .full{grid-column:1/-1}
+.form-note{font-size:11px!important;line-height:1.7!important;color:var(--muted);margin:20px 0!important}
+.booking-form button{cursor:pointer}
+@media(max-width:600px){.booking-form{padding:18px}.form-grid{grid-template-columns:1fr}.booking-form .full{grid-column:auto}}
+
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <a class="brand-wrap" href="#home"><img class="brand-logo" src="images/lexis-logo.jpg" alt="Lexi's Nail Designs logo"><span class="brand">Lexi's Nail Designs<small>Oromocto · New Brunswick</small></span></a>
+  <nav><a href="#gallery">Gallery</a><a href="#services">Prices</a><a href="#pressons">Press-ons</a><a class="navbook" href="#booking">Book now</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">The everyday, beautifully redone.</div>
+    <h1>Good nails.<span>Great mood.</span></h1>
+    <p>Your next little obsession starts here. Explore my nail designs, find your favourite look, and make an ordinary day feel a little more special.</p>
+    <a class="button" href="#gallery">Find your next set</a>
+    <div class="hero-note">I create every set with care in Oromocto, New Brunswick.</div>
+  </div>
+  <div class="hero-photo"><img src="images/nail-design-01.jpg" alt="A custom cream and gold nail set by Lexi"></div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="section-head"><div class="eyebrow">The nail wardrobe</div><h2>Meet your new favourites.</h2><div class="sub">These are sets I've created. Tap through the gallery for inspiration.</div></div>
+  <div class="gallery">
+    <article class="tile"><img src="images/nail-design-02.jpg" alt="Neutral pink nails with gold and white details"><h3>Golden Details</h3></article>
+    <article class="tile"><img src="images/nail-design-03.jpg" alt="Red and white playful nail art with character details"><h3>Cherry Play</h3></article>
+    <article class="tile"><img src="images/nail-design-04.jpg" alt="Pink and white French nails with gold accents"><h3>Pink French</h3></article>
+    <article class="tile"><img src="images/nail-design-05.jpg" alt="Iced pearl nails with a soft pearly finish"><h3>Iced pearl</h3></article>
+    <article class="tile"><img src="images/nail-design-06.jpg" alt="Cream and gold detailed nail art"><h3>Deerly beloved</h3></article>
+    <article class="tile"><img src="images/nail-design-07.jpg" alt="Detailed black and silver nail art"><h3>Silver Lining</h3></article>
+  </div>
+</section>
+
+<section class="story"><div class="eyebrow" style="color:#f2d9df">Small details. Big personality.</div><h2>Life's too short for boring nails.</h2><p>From a classic French to a bold, detailed set, I love creating looks that feel like you.</p></section>
+
+<section class="section services" id="services">
+  <div class="section-head"><div class="eyebrow">The details</div><h2>Services &amp; pricing.</h2><div class="sub">A starting point for your next set. Add-ons may affect the final total.</div></div>
+  <div class="price-grid">
+    <div class="price-card"><h3>Nail services</h3><div class="price-row"><span>Builder gel</span><span>$18</span></div><div class="price-row"><span>Extend gel</span><span>$23</span></div><div class="price-row"><span>Polygel</span><span>$30</span></div><div class="price-row"><span>Gel-X</span><span>$20</span></div></div>
+    <div class="price-card"><h3>Length</h3><div class="price-row"><span>Short</span><span>$20</span></div><div class="price-row"><span>Medium</span><span>$30</span></div><div class="price-row"><span>Long</span><span>$45</span></div><div class="price-row"><span>Extra long</span><span>$55</span></div></div>
+    <div class="price-card"><h3>Art</h3><div class="price-row"><span>Solid colour</span><span>$10</span></div><div class="price-row"><span>Full French</span><span>$15</span></div><div class="price-row"><span>Simple nail art</span><span>$20</span></div><div class="price-row"><span>Advanced art</span><span>$30</span></div><div class="price-row"><span>3D, chrome, bling, etc.</span><span>$35</span></div></div>
+    <div class="price-card"><h3>Extras</h3><div class="price-row"><span>Soak off</span><span>Starting at $20</span></div><div class="price-row"><span>Fill-ins</span><span>$20</span></div></div>
+  </div>
+  <p class="price-note">Prices are shown as provided in the current price list. Please confirm your design, length and final total with me before your appointment.</p>
+</section>
+
+<section class="pressons" id="pressons">
+  <img src="images/nail-design-02.jpg" alt="A custom nail design by Lexi">
+  <div><div class="eyebrow">A little set to take home</div><h2>Your nails, your way.</h2><p>Want a custom press-on set? Share your inspiration, preferred shape and length, and I'll work with you to create a design made just for you.</p><a class="button" href="https://www.instagram.com/lexis.naildesigns/" target="_blank" rel="noopener">Enquire on Instagram</a></div>
+</section>
+
+<section class="section booking" id="booking">
+  <div class="eyebrow">Your next set starts here</div>
+  <h2>Book now.</h2>
+  <p class="sub">Choose your service and an available appointment time using my online booking system. Your appointment details and confirmation will be managed through Square.</p>
+  <p class="booking-instruction"><strong>A quick note before booking</strong>Please select the service you would like when scheduling your appointment. If you are unsure which service to choose, please let me know in the booking notes and I will be happy to help.</p>
+  <div class="square-booking-embed">
+    <script src="https://square.site/appointments/buyer/widget/jspuiyolqgpg8b/LW75P57N3DA3J.js"></script>
+  </div>
+  <p class="price-note">Appointments in Oromocto, New Brunswick · Payment is arranged in person.</p>
+</section>
+
+<section class="contact"><h2>Let's find your next set.</h2><p>Oromocto, New Brunswick<br><a href="tel:+15062599270">(506) 259-9270</a></p><a class="social" href="https://www.instagram.com/lexis.naildesigns/" target="_blank" rel="noopener">@lexis.naildesigns on Instagram</a></section>
+</main>
+<footer><span>LEXI'S NAIL DESIGNS</span><span>OROMOCTO, NEW BRUNSWICK</span><span>© <span id="year"></span></span></footer>
+<a class="button mobile-cta" href="#booking">Book now</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
