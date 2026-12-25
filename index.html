@@ -1,4 +1,3 @@
-```
 <!doctype html>
 <html lang="en">
 <head>
@@ -21,7 +20,7 @@ nav{display:flex;gap:26px;align-items:center;font-size:10px;letter-spacing:.13em
 .services{background:var(--paper)}.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.price-card{border:1px solid var(--line);padding:25px 27px;background:#fffdfa}.price-card h3{font-size:25px;margin:0 0 17px;padding-bottom:12px;border-bottom:1px solid var(--line)}.price-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dotted #d9cbc5;font-size:12px}.price-row:last-child{border:0}.price-row span:last-child{font-weight:600;color:var(--rose-dark);white-space:nowrap}.price-note{font-size:11px;color:var(--muted);line-height:1.7;margin-top:22px}
 .pressons{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;background:#f0e5e1}.pressons img{width:100%;height:390px;object-fit:cover}.pressons h2{font-size:42px}.pressons p{font-size:13px;line-height:1.9;color:#75686a;max-width:440px}
 .booking{text-align:center;background:var(--paper)}.booking p{max-width:520px;margin:0 auto 24px}.booking-instruction{max-width:620px;margin:0 auto 28px!important;padding:16px 22px;border:1px solid var(--line);background:#fffdfa;color:var(--muted);font-size:12px;line-height:1.8}.booking-instruction strong{display:block;margin-bottom:4px;color:var(--rose-dark);font-family:"Playfair Display",serif;font-size:17px;font-weight:400}.contact{background:#ead8d7;text-align:center;padding:55px 7vw}.contact h2{font-size:34px;margin:10px 0}.contact p{font-size:12px;color:#6d5d60;line-height:1.9}.social{display:inline-block;margin-top:12px;border-bottom:1px solid var(--rose-dark);padding-bottom:4px;color:var(--rose-dark);font-size:12px}
-footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:.08em}.mobile-cta{display:none}
+footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:10px;letter-spacing:.08em}.admin-upload{display:inline-block;padding:7px 10px;border:1px solid #8d6b70;border-radius:2px;color:#eadcda;font-size:9px;letter-spacing:.12em;text-transform:uppercase;opacity:.78;transition:.2s}.admin-upload:hover{opacity:1;background:#593f43;color:#fff}.mobile-cta{display:none}
 @media(max-width:760px){header{min-height:76px;padding:9px 5vw;align-items:center}.brand-logo{width:53px;height:53px}.brand{font-size:17px}nav{gap:10px;flex-wrap:wrap;justify-content:flex-end;font-size:8px;max-width:58%}nav .navbook{padding:9px 10px}.hero{grid-template-columns:1fr;padding:38px 6vw;gap:25px}.hero-photo{height:330px;grid-row:1}.hero-copy{grid-row:2}h1{font-size:57px}.section{padding:58px 6vw}.section h2,.pressons h2{font-size:34px}.gallery{grid-template-columns:1fr 1fr;gap:10px}.tile{padding:7px}.tile img{height:245px}.tile h3{font-size:17px}.price-grid{grid-template-columns:1fr;gap:14px}.pressons{grid-template-columns:1fr;padding:55px 6vw;gap:25px}.pressons img{height:300px}.story h2{font-size:31px}.booking{padding:60px 6vw}footer{flex-direction:column;text-align:center}.mobile-cta{display:block;position:fixed;bottom:12px;left:5%;width:90%;text-align:center;z-index:8;box-shadow:0 5px 25px #4a303455}body{padding-bottom:65px}}
 
 .booking-form{max-width:760px;margin:32px auto 0;text-align:left;background:#fffdfa;border:1px solid var(--line);padding:28px}
@@ -90,7 +89,7 @@ footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-co
 
 <section class="contact"><h2>Let's find your next set.</h2><p>Oromocto, New Brunswick<br><a href="tel:+15062599270">(506) 259-9270</a></p><a class="social" href="https://www.instagram.com/lexis.naildesigns/" target="_blank" rel="noopener">@lexis.naildesigns on Instagram</a></section>
 </main>
-<footer><span>LEXI'S NAIL DESIGNS</span><span>OROMOCTO, NEW BRUNSWICK</span><span>© <span id="year"></span></span></footer>
+<footer><span>LEXI'S NAIL DESIGNS</span><span>OROMOCTO, NEW BRUNSWICK</span><span>© <span id="year"></span></span><a class="admin-upload" href="/admin/" aria-label="Open private nail gallery uploader">Upload new designs</a></footer>
 <a class="button mobile-cta" href="#booking">Book now</a>
 <script>
 (async function loadNailGallery(){
@@ -119,4 +118,3 @@ footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-co
 </script>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
-```
