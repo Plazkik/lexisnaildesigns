@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: Plazik/lexisnaildesigns
+  repo: Plazkik/lexisnaildesigns
   branch: main
   # Netlify handles the GitHub OAuth sign-in; do not add base_url here.
 
