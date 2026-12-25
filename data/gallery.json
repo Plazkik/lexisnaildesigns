@@ -1,0 +1,28 @@
+{
+  "designs": [
+    {
+      "name": "Golden Details",
+      "image": "images/nail-design-02.jpg"
+    },
+    {
+      "name": "Cherry Play",
+      "image": "images/nail-design-03.jpg"
+    },
+    {
+      "name": "Pink French",
+      "image": "images/nail-design-04.jpg"
+    },
+    {
+      "name": "Iced pearl",
+      "image": "images/nail-design-05.jpg"
+    },
+    {
+      "name": "Deerly beloved",
+      "image": "images/nail-design-06.jpg"
+    },
+    {
+      "name": "Silver Lining",
+      "image": "images/nail-design-07.jpg"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+LEXI'S NAIL DESIGNS — GALLERY MANAGER FILES
+
+Upload the contents of this package into the ROOT of the existing GitHub repository, keeping the existing images/ folder and all existing files. Allow index.html to be replaced when prompted. The new files/folders are admin/ and data/.
+
+The gallery reads data/gallery.json. The admin editor is at /admin/ and uses Sveltia CMS with GitHub sign-in via Netlify OAuth. After upload, configure a GitHub OAuth App and add it in Netlify Project configuration > Security > OAuth > Authentication Providers (GitHub). OAuth callback URL: https://api.netlify.com/auth/done. Homepage URL should be the live Netlify site URL. Do not paste client secrets into website files or share them in chat.
+
+The CMS config points to GitHub repository Plazik/lexisnaildesigns on branch main. Uploaded photos are saved under images/gallery/. Each gallery item has only a Design name and Nail photo field. The public gallery displays only the image and name.
+
+Important: the CMS page is not password-protected until OAuth is configured. Do not share /admin/ as a private editing tool before completing OAuth.

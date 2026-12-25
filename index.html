@@ -1,3 +1,4 @@
+```
 <!doctype html>
 <html lang="en">
 <head>
@@ -55,14 +56,7 @@ footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-co
 
 <section class="section" id="gallery">
   <div class="section-head"><div class="eyebrow">The nail wardrobe</div><h2>Meet your new favourites.</h2><div class="sub">These are sets I've created. Tap through the gallery for inspiration.</div></div>
-  <div class="gallery">
-    <article class="tile"><img src="images/nail-design-02.jpg" alt="Neutral pink nails with gold and white details"><h3>Golden Details</h3></article>
-    <article class="tile"><img src="images/nail-design-03.jpg" alt="Red and white playful nail art with character details"><h3>Cherry Play</h3></article>
-    <article class="tile"><img src="images/nail-design-04.jpg" alt="Pink and white French nails with gold accents"><h3>Pink French</h3></article>
-    <article class="tile"><img src="images/nail-design-05.jpg" alt="Iced pearl nails with a soft pearly finish"><h3>Iced pearl</h3></article>
-    <article class="tile"><img src="images/nail-design-06.jpg" alt="Cream and gold detailed nail art"><h3>Deerly beloved</h3></article>
-    <article class="tile"><img src="images/nail-design-07.jpg" alt="Detailed black and silver nail art"><h3>Silver Lining</h3></article>
-  </div>
+  <div class="gallery" id="nail-gallery" aria-live="polite"></div>
 </section>
 
 <section class="story"><div class="eyebrow" style="color:#f2d9df">Small details. Big personality.</div><h2>Life's too short for boring nails.</h2><p>From a classic French to a bold, detailed set, I love creating looks that feel like you.</p></section>
@@ -98,5 +92,31 @@ footer{background:#3f3336;color:#eadcda;padding:25px 7vw;display:flex;justify-co
 </main>
 <footer><span>LEXI'S NAIL DESIGNS</span><span>OROMOCTO, NEW BRUNSWICK</span><span>© <span id="year"></span></span></footer>
 <a class="button mobile-cta" href="#booking">Book now</a>
+<script>
+(async function loadNailGallery(){
+  const gallery = document.getElementById('nail-gallery');
+  try {
+    const response = await fetch('/data/gallery.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('Gallery data could not be loaded');
+    const data = await response.json();
+    (data.designs || []).forEach((design) => {
+      if (!design || !design.name || !design.image) return;
+      const card = document.createElement('article');
+      card.className = 'tile';
+      const photo = document.createElement('img');
+      photo.src = design.image;
+      photo.alt = design.name;
+      photo.loading = 'lazy';
+      const title = document.createElement('h3');
+      title.textContent = design.name;
+      card.append(photo, title);
+      gallery.append(card);
+    });
+  } catch (error) {
+    gallery.innerHTML = '<p class="sub">The gallery is temporarily unavailable. Please check back soon.</p>';
+  }
+})();
+</script>
 <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
+```

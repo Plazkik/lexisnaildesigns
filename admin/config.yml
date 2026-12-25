@@ -1,0 +1,29 @@
+backend:
+  name: github
+  repo: Plazik/lexisnaildesigns
+  branch: main
+  # Netlify handles the GitHub OAuth sign-in; do not add base_url here.
+
+media_folder: "images/gallery"
+public_folder: "/images/gallery"
+
+collections:
+  - name: gallery
+    label: Nail Gallery
+    files:
+      - name: designs
+        label: Gallery Designs
+        file: data/gallery.json
+        format: json
+        fields:
+          - name: designs
+            label: Nail Designs
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - name: name
+                label: Design name
+                widget: string
+              - name: image
+                label: Nail photo
+                widget: image
